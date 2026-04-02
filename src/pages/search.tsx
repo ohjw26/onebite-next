@@ -3,7 +3,7 @@ import { useRouter } from "next/router";
 export default function Page() {
     const router = useRouter();
 
-    console.log(router);
-    
-    return <h1>Search</h1>;
+    const { q } = router.query;
+
+    return <h1>Search {q}</h1>;
 }
