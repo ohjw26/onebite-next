@@ -1,11 +1,32 @@
 //CSS Module
 import SearchableLayout from "@/components/searchable-layout";
 import style from "./index.module.css";
-import { ReactNode } from "react";
+import { ReactNode, useEffect } from "react";
 import books from '@/mock/books.json'
 import BookItem from "@/components/book-item";
+import { InferGetServerSidePropsType } from "next";
 
-export default function Home() {
+// SSR(Sever Side Rendering)
+// 컴포넌트보다 먼저 실행되어서, 컴포넌트에 필요한 데이터를 불러오는 함수
+export const getServerSideProps = () => {
+  const data = "hello";
+
+  return {
+    props: {
+      data,
+    },
+  };
+}; 
+
+export default function Home({
+  data,
+}: InferGetServerSidePropsType<typeof getServerSideProps>) {
+  console.log(data);
+
+  useEffect(() => {
+    console.log(window); //서버x, 브라우저에만 출력
+  }, []);
+
   return (
     <div className={style.container}>
       <section>
