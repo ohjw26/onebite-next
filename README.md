@@ -65,7 +65,7 @@ src/
 - API Routes (`pages/api/*`)
 - CSS Modules와 `next/font`
 
-## 참고
+## 관련 레포
 
-- 강의 후반의 **App Router** 파트는 별도 레포에 있습니다: [onebite-next-app-router](https://github.com/ohjw26/onebite-next-app-router)
-- 학습용 저장소이므로 실제 백엔드 없이 mock 데이터로 동작합니다.
+- **App Router 파트**: [onebite-next-app-router](https://github.com/ohjw26/onebite-next-app-router) — 강의 후반 App Router로 마이그레이션한 버전
+- **백엔드 API 서버**: [onebite-next-server](https://github.com/ohjw26/onebite-next-server) — 강의에서 제공한 NestJS + Prisma 기반 도서 API 서버 (Vercel 배포)
